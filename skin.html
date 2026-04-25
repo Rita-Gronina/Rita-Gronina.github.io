@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Скинминимализм — Beauty Trends</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Font Awesome для иконок -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<style>
+    body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        margin: 0;
+        background: #f7fbff;
+        color: #1e1e1e;
+    }
+
+    .container {
+        max-width: 1000px;
+        margin: auto;
+        padding: 40px 25px;
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 42px;
+        margin-bottom: 15px;
+    }
+    h1 i {
+        color: #4d9eff;
+        margin-right: 10px;
+    }
+    .subhead {
+        text-align: center;
+        color: #4a5568;
+        font-size: 18px;
+        margin-bottom: 40px;
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 20px;
+    }
+
+    .block {
+        background: white;
+        padding: 30px 35px;
+        border-radius: 28px;
+        margin-bottom: 30px;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.03);
+        border: 1px solid #edf2f7;
+    }
+
+    .highlight {
+        background: #e0f2fe;
+        padding: 20px 25px;
+        border-radius: 20px;
+        border-left: 6px solid #3182ce;
+        margin: 25px 0;
+    }
+
+    h2 {
+        font-size: 28px;
+        margin-top: 0;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+    h2 i {
+        color: #ff4d6d;
+        font-size: 28px;
+    }
+    h3 {
+        font-size: 22px;
+        margin: 20px 0 15px;
+    }
+
+    ul {
+        padding-left: 20px;
+    }
+    li {
+        margin: 12px 0;
+        font-size: 17px;
+        line-height: 1.5;
+    }
+    li i {
+        color: #2b6cb0;
+        width: 24px;
+        margin-right: 10px;
+    }
+
+    .infographic-mini {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        gap: 20px;
+        margin: 30px 0;
+    }
+   .step {
+        text-align: center;
+        flex: 1;
+        min-width: 120px;
+        background: #f8fafc;
+        padding: 20px 8px;        /* уменьшили боковые отступы с 10px до 8px */
+        border-radius: 24px;
+        border: 1px dashed #cbd5e0;
+        word-break: break-word;    /* ← перенос длинных слов */
+        hyphens: auto;             /* ← перенос с дефисом (для русского) */
+    }
+    .step strong {
+        font-size: 16px;           /* немного уменьшаем жирный текст */
+        display: block;
+        margin: 8px 0 5px;
+    }
+    
+.step p {
+    font-size: 13px;           /* чуть мельче описание */
+}
+    .step .icon {
+        font-size: 36px;
+        margin-bottom: 12px;
+        color: #ff4d6d;
+    }
+
+    .btn-back {
+        display: inline-block;
+        margin-top: 20px;
+        color: #ff4d6d;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 18px;
+        transition: 0.2s;
+    }
+    .btn-back i {
+        margin-right: 8px;
+    }
+    .btn-back:hover {
+        color: #b91c1c;
+        transform: translateX(-3px);
+    }
+
+    .product-example {
+        background: #f0f9ff;
+        padding: 15px 20px;
+        border-radius: 50px;
+        display: inline-block;
+        margin: 8px 8px 0 0;
+        font-weight: 500;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1><i class="fas fa-droplet"></i> Скинминимализм</h1>
+    <div class="subhead">меньше средств — больше здоровья и сияния</div>
+
+    <!-- Что это -->
+    <div class="block">
+        <h2><i class="fas fa-seedling"></i> Что такое скинминимализм?</h2>
+        <p style="font-size: 18px; line-height: 1.6;">
+            Скинминимализм — это философия ухода, при которой вы используете <strong>минимальное количество продуктов</strong>, но каждый из них решает несколько задач и имеет доказанную эффективность. Вместо 10 баночек на полке — 3–4 многофункциональных средства, которые берегут кожу, кошелёк и время.
+        </p>
+        <p style="font-size: 17px;">
+            Раньше нам внушали: «чем больше этапов, тем лучше». Но дерматологи и косметологи сегодня подтверждают: избыток косметики разрушает защитный барьер, вызывает акне и раздражение. Минимализм возвращает коже способность восстанавливаться самостоятельно.
+        </p>
+    </div>
+
+    <!-- Принципы с иконками (инфографика) -->
+    <div class="block">
+        <h2><i class="fas fa-list-check"></i> 5 главных принципов</h2>
+        <div class="infographic-mini">
+            <div class="step">
+                <div class="icon"><i class="fas fa-cubes"></i></div>
+                <strong>Мультифункциональность</strong>
+                <p style="font-size: 14px; margin-top: 8px;">Одно средство = увлажнение + антиоксиданты + SPF</p>
+            </div>
+            <div class="step">
+                <div class="icon"><i class="fas fa-flask"></i></div>
+                <strong>Качество, а не количество</strong>
+                <p style="font-size: 14px; margin-top: 8px;">Проверенные активы: церамиды, ниацинамид, пептиды</p>
+            </div>
+            <div class="step">
+                <div class="icon"><i class="fas fa-hand-holding-heart"></i></div>
+                <strong>Бережное очищение</strong>
+                <p style="font-size: 14px; margin-top: 8px;">Без сульфатов, pH-сбалансированное</p>
+            </div>
+            <div class="step">
+                <div class="icon"><i class="fas fa-shield"></i></div>
+                <strong>Восстановление барьера</strong>
+                <p style="font-size: 14px; margin-top: 8px;">Поддержка микробиома, отказ от спирта</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Примеры средств -->
+    <div class="block">
+        <h2><i class="fas fa-pump-soap"></i> Чем заменить 10 банок?</h2>
+        <p>Вот как выглядит классический минималистичный уход (утро + вечер):</p>
+        <ul>
+            <li><i class="fas fa-sun"></i> <strong>Утро:</strong> мягкое очищение → увлажняющий крем с SPF 30+ и антиоксидантами.</li>
+            <li><i class="fas fa-moon"></i> <strong>Вечер:</strong> очищение (гидрофильное + пенка) → регенерирующее средство (крем/сыворотка с пептидами или ретинолом).</li>
+        </ul>
+        <div style="margin-top: 25px;">
+            <span class="product-example"><i class="far fa-check-circle"></i> Крем-гель с церамидами и ниацинамидом</span>
+            <span class="product-example"><i class="far fa-check-circle"></i> Масло для умывания 2-в-1</span>
+            <span class="product-example"><i class="far fa-check-circle"></i> Сыворотка с витамином С + феруловая кислота</span>
+        </div>
+    </div>
+
+    <!-- Почему это работает + highlight -->
+    <div class="block">
+        <h2><i class="fas fa-microscope"></i> Научное обоснование</h2>
+        <p>Кожа — экосистема. При чрезмерном использовании агрессивных компонентов (кислоты, ретиноиды, спирт) повреждается гидролипидная мантия. Минимализм даёт коже «передышку», и она начинает вырабатывать собственные липиды и факторы увлажнения.</p>
+        <div class="highlight">
+            <i class="fas fa-lightbulb" style="font-size: 24px; margin-right: 10px;"></i> 
+            <strong>Исследования показывают:</strong> 70% людей с чувствительной кожей заметили улучшение после перехода на рутину из 3–4 средств.
+        </div>
+        <p>Кроме того, скинминимализм снижает риск аллергических реакций и «конфликта» ингредиентов.</p>
+    </div>
+
+    <!-- Инфографика / схема -->
+    <div class="block">
+        <h2><i class="fas fa-chart-simple"></i> До и после:</h2>
+        <div style="display: flex; gap: 30px; flex-wrap: wrap; justify-content: center;">
+            <div style="background: #fee2e2; padding: 20px; border-radius: 24px; flex: 1; min-width: 200px;">
+                <h3 style="color: #b91c1c;">❌ Перегруженный уход</h3>
+                <ul style="list-style-type: none; padding: 0;">
+                    <li><i class="fas fa-times-circle" style="color:#b91c1c;"></i> 8-10 средств</li>
+                    <li><i class="fas fa-times-circle" style="color:#b91c1c;"></i> риск акне и раздражения</li>
+                    <li><i class="fas fa-times-circle" style="color:#b91c1c;"></i> высокие расходы</li>
+                </ul>
+            </div>
+            <div style="background: #dcfce7; padding: 20px; border-radius: 24px; flex: 1; min-width: 200px;">
+                <h3 style="color: #166534;">✅ Минимализм 2.0</h3>
+                <ul style="list-style-type: none; padding: 0;">
+                    <li><i class="fas fa-check-circle" style="color:#166534;"></i> 3-4 умных продукта</li>
+                    <li><i class="fas fa-check-circle" style="color:#166534;"></i> спокойная, сияющая кожа</li>
+                    <li><i class="fas fa-check-circle" style="color:#166534;"></i> экономия до 40%</li>
+                </ul>
+            </div>
+        </div>
+        <p style="margin-top: 20px;"><i class="fas fa-arrow-right"></i> Переход на минимализм рекомендуется постепенно, в течение 2–3 недель.</p>
+    </div>
+
+    <!-- Заключительный совет -->
+    <div class="highlight" style="background: #fef9c3; border-left-color: #eab308;">
+        <i class="fas fa-heart" style="color: #b45309;"></i> 
+        <strong>Совет Beauty Trends:</strong> начните с анализа текущих средств. Оставьте базу: очищение, увлажнение, защита SPF. Добавляйте активы точечно.
+    </div>
+
+    <a href="index.html" class="btn-back"><i class="fas fa-arrow-left"></i> Назад на главную</a>
+
+</div>
+<!-- небольшой footer как на главной -->
+<footer style="text-align: center; padding: 30px; background: #0b0b0b; color: #ccc; margin-top: 40px;">
+    <p>© 2026 Beauty Trends — образовательный проект</p>
+</footer>
+</body>
+</html>
